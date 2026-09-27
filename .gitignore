@@ -12,3 +12,7 @@ unix-system-programming/multithreading/thread-cancellation
 unix-system-programming/multithreading/thread-synchronization-sem
 unix-system-programming/multithreading/threads-ud/thrd
 unix-system-programming/multithreading/threads-ud/thread1
+venv/
+__pycache__/
+*.pyc
+.env
